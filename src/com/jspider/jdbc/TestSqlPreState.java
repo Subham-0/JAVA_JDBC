@@ -10,7 +10,7 @@ public class TestSqlPreState {
         try {
             Connection con = DriverManager.getConnection(url, username, password);
             System.out.println("connected");
-            //String innerString = "insert into companydb.emp values(0,?,?,?,?)";
+        //String innerString = "insert into companydb.emp values(0,?,?,?,?)";
 
 
 //            PreparedStatement pst = con.prepareStatement(innerString);
@@ -20,14 +20,14 @@ public class TestSqlPreState {
 //            pst.setInt(4, 34);
 //            pst.execute();
 
-            //update
+        //update
 //            String updateQuery = "update companydb.emp set ename = ? where empid = ?";
 //            PreparedStatement pst2 = con.prepareStatement(updateQuery);
 //            pst2.setString(1,"Rahul");
 //            pst2.setInt(2,3);
 //            pst2.execute();
 
-            //delete
+        //delete
 //            String deleteQuery = "delete from companydb.emp where empid=?";
 //            PreparedStatement pst3 = con.prepareStatement(deleteQuery);
 //            pst3.setInt(1, 3);
@@ -37,6 +37,8 @@ public class TestSqlPreState {
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
+
+
     }
 
 
